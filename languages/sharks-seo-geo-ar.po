@@ -1,0 +1,530 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Sharks SEO & GEO Toolkit 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/arabysoft705/sharks-seo-geo/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: sharks-seo-geo\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "SEO & GEO Toolkit"
+msgstr "أدوات SEO و GEO"
+
+msgid "Free tools for search engines (SEO) and AI answer engines (GEO). Add them to any page with the shortcode below."
+msgstr "أدوات مجانية لمحركات البحث (SEO) ومحركات الإجابة بالذكاء الاصطناعي (GEO). أضفها لأي صفحة بالكود المختصر بالأسفل."
+
+msgid "Shortcodes"
+msgstr "الأكواد المختصرة"
+
+msgid "All tools in tabs"
+msgstr "كل الأدوات في تبويبات"
+
+msgid "SEO & GEO page analyzer"
+msgstr "محلل SEO و GEO للصفحات"
+
+msgid "Google result preview"
+msgstr "معاينة نتيجة جوجل"
+
+msgid "Schema (JSON-LD) generator"
+msgstr "مولّد Schema (JSON-LD)"
+
+msgid "Keyword density (Arabic aware)"
+msgstr "كثافة الكلمات المفتاحية (تدعم العربية)"
+
+msgid "A physical llms.txt file exists in your site root; your web server will serve it instead of the generated one."
+msgstr "يوجد ملف llms.txt فعلي في جذر موقعك، وسيعرضه الخادم بدلاً من الملف المولَّد تلقائياً."
+
+msgid "Generate /llms.txt"
+msgstr "توليد /llms.txt"
+
+msgid "Serve an automatic llms.txt that lists your key content for AI models"
+msgstr "عرض ملف llms.txt تلقائي يسرد أهم محتوى موقعك لنماذج الذكاء الاصطناعي"
+
+msgid "Introduction"
+msgstr "المقدمة"
+
+msgid "A few sentences on who you are, what you offer and where you operate."
+msgstr "بضع جمل عن هويتك، وما تقدمه، والمناطق التي تخدمها."
+
+msgid "Content types"
+msgstr "أنواع المحتوى"
+
+msgid "Items per type"
+msgstr "عدد العناصر لكل نوع"
+
+msgid "Analyzer"
+msgstr "المحلل"
+
+msgid "Analyses per visitor"
+msgstr "عدد التحليلات لكل زائر"
+
+msgid "Maximum analyses per IP address every 10 minutes (0 = unlimited). Administrators are never limited."
+msgstr "أقصى عدد تحليلات لكل عنوان IP كل 10 دقائق (0 = بلا حد). المديرون غير مقيّدين."
+
+msgid "Try it"
+msgstr "جرّبها"
+
+msgid "Title tag"
+msgstr "وسم العنوان (Title)"
+
+msgid "The page has no <title>. Add a unique title of 30–60 characters with the main keyword near the start."
+msgstr "الصفحة بلا وسم <title>. أضف عنواناً فريداً من 30 إلى 60 حرفاً والكلمة المفتاحية قرب بدايته."
+
+msgid "Title is %d characters. Aim for 30–60 so it is not cut off in search results."
+msgstr "طول العنوان %d حرفاً. الأفضل بين 30 و 60 حتى لا يُقطع في نتائج البحث."
+
+msgid "Good length (%d characters)."
+msgstr "طول مناسب (%d حرفاً)."
+
+msgid "Meta description"
+msgstr "الوصف التعريفي (Meta description)"
+
+msgid "No meta description. Write 70–160 characters that summarise the page and invite the click."
+msgstr "لا يوجد وصف تعريفي. اكتب من 70 إلى 160 حرفاً تلخص الصفحة وتشجع على النقر."
+
+msgid "Description is %d characters. Aim for 70–160."
+msgstr "طول الوصف %d حرفاً. الأفضل بين 70 و 160."
+
+msgid "H1 heading"
+msgstr "عنوان H1"
+
+msgid "No H1 found. Add one H1 that states the main topic of the page."
+msgstr "لا يوجد H1. أضف عنوان H1 واحداً يوضح موضوع الصفحة الرئيسي."
+
+msgid "%d H1 headings found. Keep a single H1 and use H2/H3 for sections."
+msgstr "يوجد %d عناوين H1. اكتفِ بعنوان H1 واحد واستخدم H2/H3 للأقسام."
+
+msgid "Exactly one H1."
+msgstr "عنوان H1 واحد فقط."
+
+msgid "Heading hierarchy"
+msgstr "تسلسل العناوين"
+
+msgid "Heading levels are skipped (%s). Use H2 under H1, H3 under H2, and so on."
+msgstr "هناك مستويات عناوين متخطاة (%s). ضع H2 تحت H1، وH3 تحت H2، وهكذا."
+
+msgid "Headings follow a logical order."
+msgstr "العناوين مرتبة بشكل منطقي."
+
+msgid "Canonical URL"
+msgstr "الرابط الأساسي (Canonical)"
+
+msgid "No canonical tag. Add <link rel=\"canonical\"> to avoid duplicate-content issues."
+msgstr "لا يوجد وسم canonical. أضف <link rel=\"canonical\"> لتجنب مشاكل المحتوى المكرر."
+
+msgid "Canonical tag present."
+msgstr "وسم canonical موجود."
+
+msgid "Indexable"
+msgstr "قابلية الأرشفة"
+
+msgid "The page has a noindex directive, so search engines and AI search will not show it."
+msgstr "الصفحة عليها توجيه noindex، فلن تظهر في محركات البحث ولا في البحث بالذكاء الاصطناعي."
+
+msgid "No noindex directive."
+msgstr "لا يوجد توجيه noindex."
+
+msgid "Language attribute"
+msgstr "سمة اللغة"
+
+msgid "Add a lang attribute to <html> (e.g. lang=\"ar\") so engines know the page language."
+msgstr "أضف سمة lang إلى وسم <html> (مثل lang=\"ar\") لتعرف المحركات لغة الصفحة."
+
+msgid "Language declared."
+msgstr "لغة الصفحة محددة."
+
+msgid "Mobile viewport"
+msgstr "توافق الجوال (Viewport)"
+
+msgid "No viewport meta tag. The page may not be mobile-friendly."
+msgstr "لا يوجد وسم viewport. قد لا تكون الصفحة متوافقة مع الجوال."
+
+msgid "Viewport meta tag present."
+msgstr "وسم viewport موجود."
+
+msgid "The page is served over HTTPS."
+msgstr "الصفحة تعمل عبر HTTPS."
+
+msgid "The page is not on HTTPS. Install an SSL certificate and redirect HTTP to HTTPS."
+msgstr "الصفحة لا تعمل عبر HTTPS. ثبّت شهادة SSL وحوّل HTTP إلى HTTPS."
+
+msgid "Image alt text"
+msgstr "النص البديل للصور"
+
+msgid "No images on the page."
+msgstr "لا توجد صور في الصفحة."
+
+msgid "%1$d of %2$d images have no alt attribute. Describe each image in a few words."
+msgstr "%1$d من %2$d صورة بلا سمة alt. صف كل صورة في بضع كلمات."
+
+msgid "All %d images have alt text."
+msgstr "كل الصور (%d) لها نص بديل."
+
+msgid "Content length"
+msgstr "طول المحتوى"
+
+msgid "Only %d words of visible text. Thin pages rarely rank or get cited; cover the topic fully."
+msgstr "%d كلمة فقط من النص الظاهر. الصفحات الضعيفة نادراً ما تتصدر أو يُستشهد بها؛ غطِّ الموضوع بالكامل."
+
+msgid "%d words of visible text."
+msgstr "%d كلمة من النص الظاهر."
+
+msgid "Internal links"
+msgstr "الروابط الداخلية"
+
+msgid "Only %d internal links. Link to related pages to spread authority and help crawlers."
+msgstr "%d روابط داخلية فقط. اربط بالصفحات ذات الصلة لتوزيع القوة ومساعدة الزواحف."
+
+msgid "%1$d internal and %2$d external links."
+msgstr "%1$d رابط داخلي و %2$d رابط خارجي."
+
+msgid "Open Graph tags"
+msgstr "وسوم Open Graph"
+
+msgid "Missing: %s. These control how the page looks when shared."
+msgstr "ناقص: %s. هذه الوسوم تتحكم في شكل الصفحة عند مشاركتها."
+
+msgid "og:title, og:description and og:image are set."
+msgstr "og:title و og:description و og:image موجودة."
+
+msgid "AI search crawlers"
+msgstr "زواحف البحث بالذكاء الاصطناعي"
+
+msgid "robots.txt blocks AI search/answer bots: %s. These pages cannot be fetched or cited in their answers."
+msgstr "ملف robots.txt يحظر روبوتات البحث والإجابة بالذكاء الاصطناعي: %s. لن تتمكن من قراءة هذه الصفحات أو الاستشهاد بها في إجاباتها."
+
+msgid "AI search bots are allowed. Training bots are blocked (%s) — fine if that is your choice, but it can reduce how well models know your brand."
+msgstr "روبوتات البحث بالذكاء الاصطناعي مسموح لها. روبوتات التدريب محظورة (%s) — لا بأس إن كان هذا اختيارك، لكنه قد يقلل معرفة النماذج بعلامتك التجارية."
+
+msgid "robots.txt allows the major AI crawlers to read this page."
+msgstr "ملف robots.txt يسمح لأهم زواحف الذكاء الاصطناعي بقراءة هذه الصفحة."
+
+msgid "/llms.txt found — a curated map of your site for language models."
+msgstr "تم العثور على /llms.txt — خريطة منظمة لموقعك موجهة لنماذج اللغة."
+
+msgid "No /llms.txt. It is an emerging convention, not a ranking factor; this plugin can generate one for you."
+msgstr "لا يوجد /llms.txt. هو عُرف ناشئ وليس عامل ترتيب، وهذه الإضافة تستطيع توليده لك."
+
+msgid "Structured data"
+msgstr "البيانات المنظمة"
+
+msgid "No schema.org markup. Add JSON-LD (Article, Organization, FAQPage, Product, LocalBusiness…) so machines understand the entities on the page."
+msgstr "لا توجد بيانات schema.org. أضف JSON-LD (Article أو Organization أو FAQPage أو Product أو LocalBusiness…) لتفهم الآلات الكيانات في الصفحة."
+
+msgid "Found: %s."
+msgstr "موجود: %s."
+
+msgid "Author (E-E-A-T)"
+msgstr "الكاتب (E-E-A-T)"
+
+msgid "No clear author. Show who wrote the page, with a short bio and credentials, and add author to the schema."
+msgstr "الكاتب غير واضح. اعرض من كتب الصفحة مع نبذة قصيرة ومؤهلاته، وأضف author إلى الـ Schema."
+
+msgid "Author is identified."
+msgstr "الكاتب معروف."
+
+msgid "Content freshness"
+msgstr "حداثة المحتوى"
+
+msgid "No publish or update date found. Show the date and add datePublished/dateModified to the schema; AI answers favour fresh sources."
+msgstr "لا يوجد تاريخ نشر أو تحديث. اعرض التاريخ وأضف datePublished/dateModified إلى الـ Schema؛ إجابات الذكاء الاصطناعي تفضّل المصادر الحديثة."
+
+msgid "Last dated %s — over a year old. Review and update the content."
+msgstr "آخر تاريخ %s — مر عليه أكثر من سنة. راجع المحتوى وحدّثه."
+
+msgid "Content is dated within the last year."
+msgstr "المحتوى مؤرخ خلال آخر سنة."
+
+msgid "Question-style headings"
+msgstr "عناوين بصيغة أسئلة"
+
+msgid "No H2/H3 subheadings. Break the content into sections titled with the questions people ask."
+msgstr "لا توجد عناوين فرعية H2/H3. قسّم المحتوى لأقسام عناوينها هي الأسئلة التي يطرحها الناس."
+
+msgid "No subheading is phrased as a question. Turn some into real user questions (How…? What is…?) — that is how people prompt AI assistants."
+msgstr "لا يوجد عنوان فرعي بصيغة سؤال. حوّل بعضها إلى أسئلة حقيقية (كيف…؟ ما هو…؟) — هكذا يسأل الناس مساعدات الذكاء الاصطناعي."
+
+msgid "%1$d of %2$d subheadings match how people ask questions."
+msgstr "%1$d من %2$d عنوان فرعي تطابق طريقة سؤال الناس."
+
+msgid "Lists and tables"
+msgstr "القوائم والجداول"
+
+msgid "No lists or tables in the content. Steps, comparisons and specs in lists/tables are easy for AI engines to extract and quote."
+msgstr "لا توجد قوائم أو جداول في المحتوى. الخطوات والمقارنات والمواصفات في قوائم وجداول يسهل على محركات الذكاء الاصطناعي استخراجها واقتباسها."
+
+msgid "%1$d lists and %2$d tables give the content extractable structure."
+msgstr "%1$d قائمة و %2$d جدول تمنح المحتوى بنية قابلة للاستخراج."
+
+msgid "Concise answer paragraphs"
+msgstr "فقرات إجابة مختصرة"
+
+msgid "No text paragraphs found in the main content."
+msgstr "لا توجد فقرات نصية في المحتوى الرئيسي."
+
+msgid "%1$d of %2$d paragraphs exceed 120 words. Open each section with a direct 40–60 word answer, then expand."
+msgstr "%1$d من %2$d فقرة تتجاوز 120 كلمة. ابدأ كل قسم بإجابة مباشرة من 40 إلى 60 كلمة، ثم توسّع."
+
+msgid "Paragraphs are short enough to be quoted as answers."
+msgstr "الفقرات قصيرة بما يكفي لاقتباسها كإجابات."
+
+msgid "Facts and cited sources"
+msgstr "الحقائق والمصادر"
+
+msgid "The content includes specific figures and links out to sources — the kind of material AI engines like to cite."
+msgstr "المحتوى يتضمن أرقاماً محددة وروابط لمصادر — وهذا ما تحب محركات الذكاء الاصطناعي الاستشهاد به."
+
+msgid "Add concrete numbers, statistics or examples and link to the original sources. Verifiable facts make a page more quotable."
+msgstr "أضف أرقاماً وإحصائيات وأمثلة محددة واربطها بمصادرها الأصلية. الحقائق القابلة للتحقق تجعل الصفحة أسهل في الاقتباس."
+
+msgid "FAQ section"
+msgstr "قسم الأسئلة الشائعة"
+
+msgid "The page answers frequent questions in a dedicated block."
+msgstr "الصفحة تجيب عن الأسئلة الشائعة في قسم مخصص."
+
+msgid "No FAQ block. A short FAQ with real questions (and FAQPage schema) gives engines ready-made answers."
+msgstr "لا يوجد قسم أسئلة شائعة. قسم قصير بأسئلة حقيقية (مع FAQPage schema) يمنح المحركات إجابات جاهزة."
+
+msgid "Please enter a URL."
+msgstr "من فضلك أدخل رابطاً."
+
+msgid "This URL is not valid or points to a private address."
+msgstr "هذا الرابط غير صالح أو يشير إلى عنوان خاص."
+
+msgid "Could not fetch the page: %s"
+msgstr "تعذّر جلب الصفحة: %s"
+
+msgid "The page returned HTTP %d."
+msgstr "الصفحة أعادت HTTP %d."
+
+msgid "The URL is not an HTML page."
+msgstr "الرابط ليس صفحة HTML."
+
+msgid "Too many analyses from your connection. Please wait a few minutes and try again."
+msgstr "عدد كبير من التحليلات من اتصالك. انتظر بضع دقائق وحاول مرة أخرى."
+
+msgid "SEO & GEO analyzer"
+msgstr "محلل SEO و GEO"
+
+msgid "SERP preview"
+msgstr "معاينة نتيجة البحث"
+
+msgid "Schema generator"
+msgstr "مولّد Schema"
+
+msgid "Keyword density"
+msgstr "كثافة الكلمات"
+
+msgid "Analyze"
+msgstr "تحليل"
+
+msgid "Analyzing… this can take up to 30 seconds."
+msgstr "جارٍ التحليل… قد يستغرق ذلك حتى 30 ثانية."
+
+msgid "SEO score"
+msgstr "درجة SEO"
+
+msgid "GEO score (AI search)"
+msgstr "درجة GEO (البحث بالذكاء الاصطناعي)"
+
+msgid "Search engine optimization"
+msgstr "تحسين محركات البحث (SEO)"
+
+msgid "Generative engine optimization"
+msgstr "تحسين محركات الإجابة التوليدية (GEO)"
+
+msgid "AI crawler access (robots.txt)"
+msgstr "وصول زواحف الذكاء الاصطناعي (robots.txt)"
+
+msgid "Bot"
+msgstr "الروبوت"
+
+msgid "Company"
+msgstr "الشركة"
+
+msgid "Purpose"
+msgstr "الغرض"
+
+msgid "Access"
+msgstr "الوصول"
+
+msgid "Allowed"
+msgstr "مسموح"
+
+msgid "Blocked"
+msgstr "محظور"
+
+msgid "Model training"
+msgstr "تدريب النماذج"
+
+msgid "AI search"
+msgstr "البحث بالذكاء الاصطناعي"
+
+msgid "User requests"
+msgstr "طلبات المستخدمين"
+
+msgid "Pass"
+msgstr "ممتاز"
+
+msgid "Improve"
+msgstr "يحتاج تحسين"
+
+msgid "Fix"
+msgstr "يحتاج إصلاح"
+
+msgid "Something went wrong. Please try again."
+msgstr "حدث خطأ. حاول مرة أخرى."
+
+msgid "Title"
+msgstr "العنوان"
+
+msgid "Description"
+msgstr "الوصف"
+
+msgid "URL"
+msgstr "الرابط"
+
+msgid "characters"
+msgstr "حرف"
+
+msgid "Desktop"
+msgstr "كمبيوتر"
+
+msgid "Mobile"
+msgstr "جوال"
+
+msgid "Schema type"
+msgstr "نوع الـ Schema"
+
+msgid "FAQ page"
+msgstr "صفحة أسئلة شائعة"
+
+msgid "Article"
+msgstr "مقال"
+
+msgid "Local business"
+msgstr "نشاط تجاري محلي"
+
+msgid "Organization"
+msgstr "مؤسسة"
+
+msgid "Question"
+msgstr "السؤال"
+
+msgid "Answer"
+msgstr "الإجابة"
+
+msgid "+ Add question"
+msgstr "+ إضافة سؤال"
+
+msgid "Remove"
+msgstr "حذف"
+
+msgid "Headline"
+msgstr "العنوان الرئيسي"
+
+msgid "Author name"
+msgstr "اسم الكاتب"
+
+msgid "Author profile URL"
+msgstr "رابط ملف الكاتب"
+
+msgid "Image URL"
+msgstr "رابط الصورة"
+
+msgid "Date published"
+msgstr "تاريخ النشر"
+
+msgid "Date modified"
+msgstr "تاريخ التعديل"
+
+msgid "Publisher name"
+msgstr "اسم الناشر"
+
+msgid "Logo URL"
+msgstr "رابط الشعار"
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Phone"
+msgstr "الهاتف"
+
+msgid "Street address"
+msgstr "عنوان الشارع"
+
+msgid "City"
+msgstr "المدينة"
+
+msgid "Country code (e.g. SA, EG)"
+msgstr "رمز الدولة (مثل SA أو EG)"
+
+msgid "Price range (e.g. $$)"
+msgstr "نطاق الأسعار (مثل $$)"
+
+msgid "Social profiles (one URL per line)"
+msgstr "حسابات التواصل الاجتماعي (رابط في كل سطر)"
+
+msgid "Copy code"
+msgstr "نسخ الكود"
+
+msgid "Copied!"
+msgstr "تم النسخ!"
+
+msgid "Paste this into the page <head> or use your SEO plugin's custom schema field. Validate it at validator.schema.org."
+msgstr "الصق هذا الكود داخل <head> في الصفحة أو في حقل الـ Schema المخصص في إضافة الـ SEO. وتحقق منه على validator.schema.org."
+
+msgid "Paste your article text here…"
+msgstr "الصق نص مقالك هنا…"
+
+msgid "Focus keyword (optional)"
+msgstr "الكلمة المفتاحية (اختياري)"
+
+msgid "Words"
+msgstr "الكلمات"
+
+msgid "Unique words"
+msgstr "كلمات فريدة"
+
+msgid "Reading time (min)"
+msgstr "وقت القراءة (دقيقة)"
+
+msgid "Focus keyword uses"
+msgstr "مرات ظهور الكلمة المفتاحية"
+
+msgid "Density"
+msgstr "الكثافة"
+
+msgid "Phrase"
+msgstr "العبارة"
+
+msgid "Count"
+msgstr "العدد"
+
+msgid "1 word"
+msgstr "كلمة واحدة"
+
+msgid "2 words"
+msgstr "كلمتان"
+
+msgid "3 words"
+msgstr "3 كلمات"
+
+msgid "Over 3% can read as keyword stuffing. Use synonyms and related terms instead."
+msgstr "أكثر من 3% قد يُعتبر حشواً للكلمات المفتاحية. استخدم المرادفات والمصطلحات ذات الصلة."
+
+msgid "Under 0.5% — mention the keyword in the intro, a heading and the conclusion."
+msgstr "أقل من 0.5% — اذكر الكلمة المفتاحية في المقدمة وفي عنوان فرعي وفي الخاتمة."
+
+msgid "Natural keyword density."
+msgstr "كثافة طبيعية للكلمة المفتاحية."
+
+msgid "Please enable JavaScript to use these tools."
+msgstr "فعّل JavaScript لاستخدام هذه الأدوات."
+

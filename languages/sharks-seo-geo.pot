@@ -1,0 +1,537 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Sharks SEO & GEO Toolkit 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/arabysoft705/sharks-seo-geo/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: sharks-seo-geo\n"
+
+msgid "Settings"
+msgstr ""
+
+msgid "SEO & GEO Toolkit"
+msgstr ""
+
+msgid "Free tools for search engines (SEO) and AI answer engines (GEO). Add them to any page with the shortcode below."
+msgstr ""
+
+msgid "Shortcodes"
+msgstr ""
+
+msgid "All tools in tabs"
+msgstr ""
+
+msgid "SEO & GEO page analyzer"
+msgstr ""
+
+msgid "Google result preview"
+msgstr ""
+
+msgid "Schema (JSON-LD) generator"
+msgstr ""
+
+msgid "Keyword density (Arabic aware)"
+msgstr ""
+
+msgid "llms.txt"
+msgstr ""
+
+msgid "A physical llms.txt file exists in your site root; your web server will serve it instead of the generated one."
+msgstr ""
+
+msgid "Generate /llms.txt"
+msgstr ""
+
+msgid "Serve an automatic llms.txt that lists your key content for AI models"
+msgstr ""
+
+msgid "Introduction"
+msgstr ""
+
+msgid "A few sentences on who you are, what you offer and where you operate."
+msgstr ""
+
+msgid "Content types"
+msgstr ""
+
+msgid "Items per type"
+msgstr ""
+
+msgid "Analyzer"
+msgstr ""
+
+msgid "Analyses per visitor"
+msgstr ""
+
+msgid "Maximum analyses per IP address every 10 minutes (0 = unlimited). Administrators are never limited."
+msgstr ""
+
+msgid "Try it"
+msgstr ""
+
+msgid "Title tag"
+msgstr ""
+
+msgid "The page has no <title>. Add a unique title of 30–60 characters with the main keyword near the start."
+msgstr ""
+
+msgid "Title is %d characters. Aim for 30–60 so it is not cut off in search results."
+msgstr ""
+
+msgid "Good length (%d characters)."
+msgstr ""
+
+msgid "Meta description"
+msgstr ""
+
+msgid "No meta description. Write 70–160 characters that summarise the page and invite the click."
+msgstr ""
+
+msgid "Description is %d characters. Aim for 70–160."
+msgstr ""
+
+msgid "H1 heading"
+msgstr ""
+
+msgid "No H1 found. Add one H1 that states the main topic of the page."
+msgstr ""
+
+msgid "%d H1 headings found. Keep a single H1 and use H2/H3 for sections."
+msgstr ""
+
+msgid "Exactly one H1."
+msgstr ""
+
+msgid "Heading hierarchy"
+msgstr ""
+
+msgid "Heading levels are skipped (%s). Use H2 under H1, H3 under H2, and so on."
+msgstr ""
+
+msgid "Headings follow a logical order."
+msgstr ""
+
+msgid "Canonical URL"
+msgstr ""
+
+msgid "No canonical tag. Add <link rel=\"canonical\"> to avoid duplicate-content issues."
+msgstr ""
+
+msgid "Canonical tag present."
+msgstr ""
+
+msgid "Indexable"
+msgstr ""
+
+msgid "The page has a noindex directive, so search engines and AI search will not show it."
+msgstr ""
+
+msgid "No noindex directive."
+msgstr ""
+
+msgid "Language attribute"
+msgstr ""
+
+msgid "Add a lang attribute to <html> (e.g. lang=\"ar\") so engines know the page language."
+msgstr ""
+
+msgid "Language declared."
+msgstr ""
+
+msgid "Mobile viewport"
+msgstr ""
+
+msgid "No viewport meta tag. The page may not be mobile-friendly."
+msgstr ""
+
+msgid "Viewport meta tag present."
+msgstr ""
+
+msgid "HTTPS"
+msgstr ""
+
+msgid "The page is served over HTTPS."
+msgstr ""
+
+msgid "The page is not on HTTPS. Install an SSL certificate and redirect HTTP to HTTPS."
+msgstr ""
+
+msgid "Image alt text"
+msgstr ""
+
+msgid "No images on the page."
+msgstr ""
+
+msgid "%1$d of %2$d images have no alt attribute. Describe each image in a few words."
+msgstr ""
+
+msgid "All %d images have alt text."
+msgstr ""
+
+msgid "Content length"
+msgstr ""
+
+msgid "Only %d words of visible text. Thin pages rarely rank or get cited; cover the topic fully."
+msgstr ""
+
+msgid "%d words of visible text."
+msgstr ""
+
+msgid "Internal links"
+msgstr ""
+
+msgid "Only %d internal links. Link to related pages to spread authority and help crawlers."
+msgstr ""
+
+msgid "%1$d internal and %2$d external links."
+msgstr ""
+
+msgid "Open Graph tags"
+msgstr ""
+
+msgid "Missing: %s. These control how the page looks when shared."
+msgstr ""
+
+msgid "og:title, og:description and og:image are set."
+msgstr ""
+
+msgid "AI search crawlers"
+msgstr ""
+
+msgid "robots.txt blocks AI search/answer bots: %s. These pages cannot be fetched or cited in their answers."
+msgstr ""
+
+msgid "AI search bots are allowed. Training bots are blocked (%s) — fine if that is your choice, but it can reduce how well models know your brand."
+msgstr ""
+
+msgid "robots.txt allows the major AI crawlers to read this page."
+msgstr ""
+
+msgid "/llms.txt found — a curated map of your site for language models."
+msgstr ""
+
+msgid "No /llms.txt. It is an emerging convention, not a ranking factor; this plugin can generate one for you."
+msgstr ""
+
+msgid "Structured data"
+msgstr ""
+
+msgid "No schema.org markup. Add JSON-LD (Article, Organization, FAQPage, Product, LocalBusiness…) so machines understand the entities on the page."
+msgstr ""
+
+msgid "Found: %s."
+msgstr ""
+
+msgid "Author (E-E-A-T)"
+msgstr ""
+
+msgid "No clear author. Show who wrote the page, with a short bio and credentials, and add author to the schema."
+msgstr ""
+
+msgid "Author is identified."
+msgstr ""
+
+msgid "Content freshness"
+msgstr ""
+
+msgid "No publish or update date found. Show the date and add datePublished/dateModified to the schema; AI answers favour fresh sources."
+msgstr ""
+
+msgid "Last dated %s — over a year old. Review and update the content."
+msgstr ""
+
+msgid "Content is dated within the last year."
+msgstr ""
+
+msgid "Question-style headings"
+msgstr ""
+
+msgid "No H2/H3 subheadings. Break the content into sections titled with the questions people ask."
+msgstr ""
+
+msgid "No subheading is phrased as a question. Turn some into real user questions (How…? What is…?) — that is how people prompt AI assistants."
+msgstr ""
+
+msgid "%1$d of %2$d subheadings match how people ask questions."
+msgstr ""
+
+msgid "Lists and tables"
+msgstr ""
+
+msgid "No lists or tables in the content. Steps, comparisons and specs in lists/tables are easy for AI engines to extract and quote."
+msgstr ""
+
+msgid "%1$d lists and %2$d tables give the content extractable structure."
+msgstr ""
+
+msgid "Concise answer paragraphs"
+msgstr ""
+
+msgid "No text paragraphs found in the main content."
+msgstr ""
+
+msgid "%1$d of %2$d paragraphs exceed 120 words. Open each section with a direct 40–60 word answer, then expand."
+msgstr ""
+
+msgid "Paragraphs are short enough to be quoted as answers."
+msgstr ""
+
+msgid "Facts and cited sources"
+msgstr ""
+
+msgid "The content includes specific figures and links out to sources — the kind of material AI engines like to cite."
+msgstr ""
+
+msgid "Add concrete numbers, statistics or examples and link to the original sources. Verifiable facts make a page more quotable."
+msgstr ""
+
+msgid "FAQ section"
+msgstr ""
+
+msgid "The page answers frequent questions in a dedicated block."
+msgstr ""
+
+msgid "No FAQ block. A short FAQ with real questions (and FAQPage schema) gives engines ready-made answers."
+msgstr ""
+
+msgid "Please enter a URL."
+msgstr ""
+
+msgid "This URL is not valid or points to a private address."
+msgstr ""
+
+msgid "Could not fetch the page: %s"
+msgstr ""
+
+msgid "The page returned HTTP %d."
+msgstr ""
+
+msgid "The URL is not an HTML page."
+msgstr ""
+
+msgid "Too many analyses from your connection. Please wait a few minutes and try again."
+msgstr ""
+
+msgid "SEO & GEO analyzer"
+msgstr ""
+
+msgid "SERP preview"
+msgstr ""
+
+msgid "Schema generator"
+msgstr ""
+
+msgid "Keyword density"
+msgstr ""
+
+msgid "https://example.com/page"
+msgstr ""
+
+msgid "Analyze"
+msgstr ""
+
+msgid "Analyzing… this can take up to 30 seconds."
+msgstr ""
+
+msgid "SEO score"
+msgstr ""
+
+msgid "GEO score (AI search)"
+msgstr ""
+
+msgid "Search engine optimization"
+msgstr ""
+
+msgid "Generative engine optimization"
+msgstr ""
+
+msgid "AI crawler access (robots.txt)"
+msgstr ""
+
+msgid "Bot"
+msgstr ""
+
+msgid "Company"
+msgstr ""
+
+msgid "Purpose"
+msgstr ""
+
+msgid "Access"
+msgstr ""
+
+msgid "Allowed"
+msgstr ""
+
+msgid "Blocked"
+msgstr ""
+
+msgid "Model training"
+msgstr ""
+
+msgid "AI search"
+msgstr ""
+
+msgid "User requests"
+msgstr ""
+
+msgid "Pass"
+msgstr ""
+
+msgid "Improve"
+msgstr ""
+
+msgid "Fix"
+msgstr ""
+
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "URL"
+msgstr ""
+
+msgid "characters"
+msgstr ""
+
+msgid "Desktop"
+msgstr ""
+
+msgid "Mobile"
+msgstr ""
+
+msgid "Schema type"
+msgstr ""
+
+msgid "FAQ page"
+msgstr ""
+
+msgid "Article"
+msgstr ""
+
+msgid "Local business"
+msgstr ""
+
+msgid "Organization"
+msgstr ""
+
+msgid "Question"
+msgstr ""
+
+msgid "Answer"
+msgstr ""
+
+msgid "+ Add question"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Headline"
+msgstr ""
+
+msgid "Author name"
+msgstr ""
+
+msgid "Author profile URL"
+msgstr ""
+
+msgid "Image URL"
+msgstr ""
+
+msgid "Date published"
+msgstr ""
+
+msgid "Date modified"
+msgstr ""
+
+msgid "Publisher name"
+msgstr ""
+
+msgid "Logo URL"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "Street address"
+msgstr ""
+
+msgid "City"
+msgstr ""
+
+msgid "Country code (e.g. SA, EG)"
+msgstr ""
+
+msgid "Price range (e.g. $$)"
+msgstr ""
+
+msgid "Social profiles (one URL per line)"
+msgstr ""
+
+msgid "Copy code"
+msgstr ""
+
+msgid "Copied!"
+msgstr ""
+
+msgid "Paste this into the page <head> or use your SEO plugin's custom schema field. Validate it at validator.schema.org."
+msgstr ""
+
+msgid "Paste your article text here…"
+msgstr ""
+
+msgid "Focus keyword (optional)"
+msgstr ""
+
+msgid "Words"
+msgstr ""
+
+msgid "Unique words"
+msgstr ""
+
+msgid "Reading time (min)"
+msgstr ""
+
+msgid "Focus keyword uses"
+msgstr ""
+
+msgid "Density"
+msgstr ""
+
+msgid "Phrase"
+msgstr ""
+
+msgid "Count"
+msgstr ""
+
+msgid "1 word"
+msgstr ""
+
+msgid "2 words"
+msgstr ""
+
+msgid "3 words"
+msgstr ""
+
+msgid "Over 3% can read as keyword stuffing. Use synonyms and related terms instead."
+msgstr ""
+
+msgid "Under 0.5% — mention the keyword in the intro, a heading and the conclusion."
+msgstr ""
+
+msgid "Natural keyword density."
+msgstr ""
+
+msgid "Please enable JavaScript to use these tools."
+msgstr ""
+
